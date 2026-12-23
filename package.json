@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"name":"demuvie-iptv-api","private":true,"scripts":{"build":"node scripts/build.mjs","test":"node --test"},"type":"module"}
